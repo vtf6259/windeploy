@@ -1,0 +1,10 @@
+sel dis 0
+clean
+conv gpt
+cre par efi size=1000
+format fs=fat32 quick
+ass letter w
+cre par pri
+format fs=ntfs quick
+ass letter e
+exit
